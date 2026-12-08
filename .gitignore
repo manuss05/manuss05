@@ -1,0 +1,6 @@
+# Entornos y sistema
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
